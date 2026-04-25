@@ -1,0 +1,7 @@
+streamlit>=1.37.1
+pandas
+numpy
+sqlalchemy
+bcrypt
+python-dotenv
+plotly
